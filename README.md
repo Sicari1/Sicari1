@@ -65,15 +65,3 @@ I like turning my terminal and desktop into toys:
 
 - **[Yui Codex Pet](https://github.com/Sicari1/yui-codex-pet)** — a hand-animated desktop pet overlay (a *K-ON!* fan project) that mirrors my live Claude Code agent status.
 - **[DigiTokenBar](https://github.com/Sicari1/digimon)** — a Digimon that hatches and evolves from your Claude Code token usage.
-
----
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=Sicari1&hide_border=true&background=00000000" alt="streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sicari1&hide_border=true&area=true&hide_title=false&custom_title=Contribution%20Activity&color=0e75b6&line=0e75b6&point=0e75b6&bg_color=00000000" alt="activity graph"/>
-
-</div>
