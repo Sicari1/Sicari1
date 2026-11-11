@@ -11,7 +11,7 @@
 
 ### 👋 About
 
-- 🏦 **AI / Data Analytics Dept., BNK Kyongnam Bank** — I build AI agents and AI services.
+- 🏦 **AI / Data Analytics Dept., BNK Kyongnam Bank** — I build AI agents and services.
 - 🤖 I lean toward **agent development**, and my goal is to keep growing as an **AI agent engineer**.
 - 🎓 **B.S. & M.S. in Industrial Engineering, UNIST** (Data Analytics Lab).
 - 🧩 Interests: RAG, tool-calling, multi-agent harnesses, context engineering, local LLM inference.
