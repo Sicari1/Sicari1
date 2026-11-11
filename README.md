@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm SeongJin Kim 👋</h1>
-<h3 align="center">AI Agent Developer — building LLM agents, RAG, and local-LLM systems for banking</h3>
+<h3 align="center">AI Agent Developer — building AI agents, RAG, and local-LLM systems for banking</h3>
 
 <p align="center">
   <a href="mailto:kimsj7597@unist.ac.kr"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email"/></a>
@@ -11,7 +11,7 @@
 
 ### 👋 About
 
-- 🏦 **AI / Data Analytics Dept., BNK Kyongnam Bank** — I build LLM agents and AI services.
+- 🏦 **AI / Data Analytics Dept., BNK Kyongnam Bank** — I build AI agents and AI services.
 - 🤖 I lean toward **agent development**, and my goal is to keep growing as an **AI agent engineer**.
 - 🎓 **B.S. & M.S. in Industrial Engineering, UNIST** (Data Analytics Lab).
 - 🧩 Interests: RAG, tool-calling, multi-agent harnesses, context engineering, local LLM inference.
