@@ -21,8 +21,8 @@
 
 ### 🔬 Publications
 
-- **[IEEE CASE 2026]** *Multi-Field Hybrid Retrieval-Augmented Generation for Maritime Accident Root Cause Analysis*. **SeongJin Kim**, Yongmin Kim, Sungil Kim. [![DOI](https://img.shields.io/badge/DOI-10.1109%2FCASE69030.2026.11704480-blue?style=flat-square)](https://doi.org/10.1109/CASE69030.2026.11704480)
-- **[JKIIE 2026]** *A Hybrid Prompt Agent for Maritime AIS Data Analysis: Performance Optimization through Query Classification and Dynamic Routing*. **SeongJin Kim**, Sungil Kim. *Journal of the Korean Institute of Industrial Engineers*, 52(2). [![DOI](https://img.shields.io/badge/DOI-10.7232%2FJKIIE.2026.52.2.163-blue?style=flat-square)](https://doi.org/10.7232/JKIIE.2026.52.2.163)
+- **[IEEE CASE 2026]** *Multi-Field Hybrid Retrieval-Augmented Generation for Maritime Accident Root Cause Analysis*. First author. [![DOI](https://img.shields.io/badge/DOI-10.1109%2FCASE69030.2026.11704480-blue?style=flat-square)](https://doi.org/10.1109/CASE69030.2026.11704480)
+- **[JKIIE 2026]** *A Hybrid Prompt Agent for Maritime AIS Data Analysis: Performance Optimization through Query Classification and Dynamic Routing*. First author. *Journal of the Korean Institute of Industrial Engineers*, 52(2). [![DOI](https://img.shields.io/badge/DOI-10.7232%2FJKIIE.2026.52.2.163-blue?style=flat-square)](https://doi.org/10.7232/JKIIE.2026.52.2.163)
 - **[ACM ICAIF 2023]** *LLMs Analyzing the Analysts: Do BERT and GPT Extract More Value from Financial Analyst Reports?* Co-second author. [![DOI](https://img.shields.io/badge/DOI-10.1145%2F3604237.3627721-blue?style=flat-square)](https://doi.org/10.1145/3604237.3627721)
 
 ---
