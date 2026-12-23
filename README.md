@@ -2,7 +2,7 @@
 <h3 align="center">AI Agent Developer — building AI agents, RAG, and local-LLM systems for banking</h3>
 
 <p align="center">
-  <a href="mailto:kimsj7597@unist.ac.kr"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email"/></a>
+  <a href="mailto:kimsj7597@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email"/></a>
   <a href="https://scholar.google.com/citations?user=jt983zsAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="scholar"/></a>
   <img src="https://komarev.com/ghpvc/?username=Sicari1&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="views"/>
 </p>
@@ -21,9 +21,9 @@
 
 ### 🔬 Publications
 
-- **[IEEE CASE 2026]** *Multi-Field Hybrid RAG for Maritime Accident Root-Cause Analysis* — SeongJin Kim, Sungil Kim. *Accepted.*
-- **[JKIIE 2026]** *Hybrid Prompt Agent for Maritime AIS Data Analysis* — SeongJin Kim, Sungil Kim. *Journal of the Korean Institute of Industrial Engineers*, 52(2). [![DOI](https://img.shields.io/badge/DOI-10.7232%2FJKIIE.2026.52.2.163-blue?style=flat-square)](https://doi.org/10.7232/JKIIE.2026.52.2.163)
-- **[ICAIF 2023]** *LLMs Analyzing the Analysts: Do BERT and GPT Extract More Value from Financial Analyst Reports?* — 2nd author. *ACM Int'l Conf. on AI in Finance.*
+- **[IEEE CASE 2026]** *Multi-Field Hybrid Retrieval-Augmented Generation for Maritime Accident Root Cause Analysis*. **SeongJin Kim**, Yongmin Kim, Sungil Kim. [![DOI](https://img.shields.io/badge/DOI-10.1109%2FCASE69030.2026.11704480-blue?style=flat-square)](https://doi.org/10.1109/CASE69030.2026.11704480)
+- **[JKIIE 2026]** *A Hybrid Prompt Agent for Maritime AIS Data Analysis: Performance Optimization through Query Classification and Dynamic Routing*. **SeongJin Kim**, Sungil Kim. *Journal of the Korean Institute of Industrial Engineers*, 52(2). [![DOI](https://img.shields.io/badge/DOI-10.7232%2FJKIIE.2026.52.2.163-blue?style=flat-square)](https://doi.org/10.7232/JKIIE.2026.52.2.163)
+- **[ACM ICAIF 2023]** *LLMs Analyzing the Analysts: Do BERT and GPT Extract More Value from Financial Analyst Reports?* Co-second author. [![DOI](https://img.shields.io/badge/DOI-10.1145%2F3604237.3627721-blue?style=flat-square)](https://doi.org/10.1145/3604237.3627721)
 
 ---
 
