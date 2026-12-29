@@ -28,10 +28,24 @@
 
 ### 🛠️ What I build
 
-- **Multi-agent harnesses** — Claude Code–style agents for internal dev and analysis tasks.
-- **On-prem LLM serving** — deploying and running open models on the bank's closed-network GPU servers (vLLM / Ollama).
-- **Marketing-copy compliance checker** — RAG over regulation that flags risky wording and suggests rewrites.
-- **Automated analysis reports** — recurring risk/insight reports generated end-to-end.
+**🧠 LLM tools for bank work**
+
+- **LLM Wiki** — turns regulations and manuals into a wiki, with every statement linked to its source. In development.
+- **Query Agent** — turns business questions into SQL and checks the criteria before writing it. In development.
+- **CopyGuard** — reviews financial ad copy and suggests rewrites. 🏆 Grand prize, BNK hackathon (developer, team of three).
+- **Fund Advisor AI** — fund search, comparison and consultation support for branch staff.
+- **Credit memo assistant** — drafts loan review opinions from structured inputs.
+
+**📊 Data analysis & dashboards**
+
+- **Bank rate tracker** — collects and compares deposit and mortgage rates across banks every week.
+- **Management dashboards** — profitability on risk-weighted assets, and customer due diligence monitoring.
+- **Automated analysis reports** — recurring credit-risk reports, with every figure computed from the source data.
+
+**⚙️ Agents & infrastructure**
+
+- **On-prem coding agent** — a Claude Code–style CLI that runs on local models.
+- **On-prem LLM serving** — open models on closed-network GPU servers with vLLM.
 
 ---
 
@@ -79,20 +93,7 @@
 
 ### 📜 Certifications
 
-<table>
-  <tr>
-    <td><a href="https://www.dataq.or.kr/www/sub/a_06.do" title="Advanced Data Analytics Semi-Professional, Korean national data analysis certificate"><img src="https://img.shields.io/badge/ADsP-2ea44f?style=flat-square" alt="ADsP"/></a></td>
-    <td>Advanced Data Analytics Semi-Professional, Korean national data analysis certificate</td>
-  </tr>
-  <tr>
-    <td><a href="https://www.dataq.or.kr/www/sub/a_04.do" title="SQL Developer, Korean national SQL and data modeling certificate"><img src="https://img.shields.io/badge/SQLD-2ea44f?style=flat-square" alt="SQLD"/></a></td>
-    <td>SQL Developer, Korean national SQL and data modeling certificate</td>
-  </tr>
-  <tr>
-    <td><a href="https://www.jlpt.jp/e/about/levelsummary.html" title="Japanese-Language Proficiency Test, second-highest of five levels"><img src="https://img.shields.io/badge/JLPT%20N2-2ea44f?style=flat-square" alt="JLPT N2"/></a></td>
-    <td>Japanese-Language Proficiency Test, second-highest of five levels</td>
-  </tr>
-</table>
+[![ADsP](https://img.shields.io/badge/ADsP-data%20analysis-2ea44f?style=flat-square)](https://www.dataq.or.kr/www/sub/a_06.do) [![SQLD](https://img.shields.io/badge/SQLD-SQL-2ea44f?style=flat-square)](https://www.dataq.or.kr/www/sub/a_04.do) [![JLPT N2](https://img.shields.io/badge/JLPT%20N2-Japanese-2ea44f?style=flat-square)](https://www.jlpt.jp/e/about/levelsummary.html)
 
 ---
 
@@ -100,7 +101,7 @@
 
 I make games and turn my terminal and desktop into toys:
 
-- **Action RPG in Godot** (in development) — a solo project where I direct several coding agents at once.
+- **Action RPG in Godot** — my own game, in development.
 - **Typiano** — a Windows app that plays the next note of a piano piece with every keystroke.
 - **[Yui Codex Pet](https://github.com/Sicari1/yui-codex-pet)** — a hand-animated desktop pet overlay (a *K-ON!* fan project) that mirrors my live Claude Code agent status.
 - **[DigiTokenBar](https://github.com/Sicari1/digimon)** — a Digimon that hatches and evolves from your Claude Code token usage.
