@@ -13,7 +13,7 @@
 
 - 🏦 I build AI agents and data tools in the **AI Data Analytics Department, BNK Kyongnam Bank**.
 - 🎓 **B.S. & M.S. in Industrial Engineering, UNIST** (Data Analytics Lab).
-- 🧩 Interests: **LLM workflows that take repetitive work off bank staff**, multi-agent harnesses, RAG, context engineering.
+- 🧩 Interests: LLM workflows for banking, multi-agent harnesses, RAG, context engineering.
 
 ---
 
@@ -29,25 +29,24 @@
 
 **🧠 LLM tools for bank work**
 
-- **LLM Wiki**: turns regulations and manuals into a wiki, with every statement linked to its source. In development.
-- **Query Agent**: turns business questions into SQL and confirms the criteria before writing it. In development.
+- **LLM Wiki**: turns regulations and manuals into a wiki with links to the source text. In development.
+- **Query Agent**: turns business questions into SQL. In development.
 - **CopyGuard**: reviews financial ad copy and suggests rewrites. 🏆 Grand prize, BNK hackathon (developer, team of three).
 - **Fund Advisor AI**: fund search, comparison and consultation support for branch staff.
-- **Credit memo assistant**: drafts review opinions for solar facility loans.
+- **Credit memo assistant**: drafts loan review opinions.
 - **Local coding agent**: a Claude Code–style CLI that runs on local models.
 
 **📊 Data analysis & dashboards**
 
 - **Deposit and mortgage rate comparison**: a weekly table of the rates Korean banks publish.
-- **Internal dashboards**: return on risk-weighted assets, and enhanced due diligence for anti-money laundering.
-- **Automated analysis reports**: recurring credit-risk reports, with every figure computed from the source data.
+- **Dashboards**: return on risk-weighted assets, and enhanced due diligence.
+- **Automated analysis reports**: recurring credit-risk reports.
 
 ---
 
 ### 🤖 How I work
 
-- These days I do most of my work in the terminal, with **CLI coding agents running in parallel**: Claude Code, Codex and Antigravity.
-- I set the goal, the constraints and the tests. Agents write most of the code, and I decide what gets merged.
+- These days I mostly work in the terminal with CLI coding agents: Claude Code, Codex and Antigravity.
 
 ---
 
@@ -108,9 +107,9 @@
 
 ### 🎮 For fun
 
-I make games and turn my terminal and desktop into toys:
-
-- **Action RPG in Godot**: my own game, in development.
+- **Action RPG**: my own 3D game, in development.
 - **Typiano**: a Windows app that plays the next note of a piano piece with every keystroke.
-- **[Yui Codex Pet](https://github.com/Sicari1/yui-codex-pet)**: a hand-animated desktop pet overlay (a *K-ON!* fan project) that shows what my Claude Code and Codex agents are doing.
+- **Vocal practice tool**: analyzes pitch, timing and breathing in a song and makes practice notes.
+- **K-ON! location guide**: a checklist of 167 real places from the anime, with screenshots.
+- **[Yui Codex Pet](https://github.com/Sicari1/yui-codex-pet)**: a *K-ON!* desktop pet that shows what my Claude Code and Codex agents are doing.
 - **[DigiTokenBar](https://github.com/Sicari1/digimon)**: a Digimon that hatches and evolves from your Claude Code token usage.
