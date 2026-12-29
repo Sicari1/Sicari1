@@ -35,6 +35,13 @@
 
 ---
 
+### 🤖 How I work
+
+- I run **Claude Code and Codex agents in parallel** every day, at work and on side projects, and use the Antigravity CLI now and then.
+- I set the goal, the constraints and the tests. Agents write most of the code, and I decide what gets merged.
+
+---
+
 ### 🧰 Tech
 
 <table>
@@ -72,13 +79,28 @@
 
 ### 📜 Certifications
 
-![ADsP](https://img.shields.io/badge/ADsP-2ea44f?style=flat-square) ![SQLD](https://img.shields.io/badge/SQLD-2ea44f?style=flat-square) ![JLPT N2](https://img.shields.io/badge/JLPT%20N2-2ea44f?style=flat-square)
+<table>
+  <tr>
+    <td><a href="https://www.dataq.or.kr/www/sub/a_06.do" title="Advanced Data Analytics Semi-Professional, Korean national data analysis certificate"><img src="https://img.shields.io/badge/ADsP-2ea44f?style=flat-square" alt="ADsP"/></a></td>
+    <td>Advanced Data Analytics Semi-Professional, Korean national data analysis certificate</td>
+  </tr>
+  <tr>
+    <td><a href="https://www.dataq.or.kr/www/sub/a_04.do" title="SQL Developer, Korean national SQL and data modeling certificate"><img src="https://img.shields.io/badge/SQLD-2ea44f?style=flat-square" alt="SQLD"/></a></td>
+    <td>SQL Developer, Korean national SQL and data modeling certificate</td>
+  </tr>
+  <tr>
+    <td><a href="https://www.jlpt.jp/e/about/levelsummary.html" title="Japanese-Language Proficiency Test, second-highest of five levels"><img src="https://img.shields.io/badge/JLPT%20N2-2ea44f?style=flat-square" alt="JLPT N2"/></a></td>
+    <td>Japanese-Language Proficiency Test, second-highest of five levels</td>
+  </tr>
+</table>
 
 ---
 
 ### 🎮 For fun
 
-I like turning my terminal and desktop into toys:
+I make games and turn my terminal and desktop into toys:
 
+- **Action RPG in Godot** (in development) — a solo project where I direct several coding agents at once.
+- **Typiano** — a Windows app that plays the next note of a piano piece with every keystroke.
 - **[Yui Codex Pet](https://github.com/Sicari1/yui-codex-pet)** — a hand-animated desktop pet overlay (a *K-ON!* fan project) that mirrors my live Claude Code agent status.
 - **[DigiTokenBar](https://github.com/Sicari1/digimon)** — a Digimon that hatches and evolves from your Claude Code token usage.
