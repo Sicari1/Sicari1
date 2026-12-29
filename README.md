@@ -47,7 +47,7 @@
 
 ### 🤖 How I work
 
-- These days most of my work goes through coding agents: **Claude Code and Codex running in parallel**, with the Antigravity CLI now and then.
+- These days I do most of my work in the terminal, with **CLI coding agents running in parallel**: Claude Code, Codex and Antigravity.
 - I set the goal, the constraints and the tests. Agents write most of the code, and I decide what gets merged.
 
 ---
