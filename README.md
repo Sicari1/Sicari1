@@ -14,7 +14,7 @@
 - 🏦 **AI / Data Analytics Dept., BNK Kyongnam Bank** — I build AI agents and services.
 - 🤖 I lean toward **agent development**, and my goal is to keep growing as an **AI agent engineer**.
 - 🎓 **B.S. & M.S. in Industrial Engineering, UNIST** (Data Analytics Lab).
-- 🧩 Interests: RAG, tool-calling, multi-agent harnesses, context engineering, local LLM inference.
+- 🧩 Interests: **LLM workflows that take repetitive work off bank staff**, multi-agent harnesses, RAG, context engineering.
 
 ---
 
@@ -35,6 +35,7 @@
 - **CopyGuard** — reviews financial ad copy and suggests rewrites. 🏆 Grand prize, BNK hackathon (developer, team of three).
 - **Fund Advisor AI** — fund search, comparison and consultation support for branch staff.
 - **Credit memo assistant** — drafts loan review opinions from structured inputs.
+- **Local coding agent** — a Claude Code–style CLI that runs on local models.
 
 **📊 Data analysis & dashboards**
 
@@ -42,16 +43,11 @@
 - **Management dashboards** — profitability on risk-weighted assets, and customer due diligence monitoring.
 - **Automated analysis reports** — recurring credit-risk reports, with every figure computed from the source data.
 
-**⚙️ Agents & local models**
-
-- **Local coding agent** — a Claude Code–style CLI that runs on local models.
-- **Local LLM setup** — open models on a single-GPU workstation with vLLM, for development and testing.
-
 ---
 
 ### 🤖 How I work
 
-- I run **Claude Code and Codex agents in parallel** every day, at work and on side projects, and use the Antigravity CLI now and then.
+- These days most of my work goes through coding agents: **Claude Code and Codex running in parallel**, with the Antigravity CLI now and then.
 - I set the goal, the constraints and the tests. Agents write most of the code, and I decide what gets merged.
 
 ---
