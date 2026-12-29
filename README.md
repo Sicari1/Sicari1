@@ -107,7 +107,7 @@
 
 ### 🎮 For fun
 
-- **Action RPG**: my own 3D game, in development.
+- **Action RPG in Godot**: my own 3D game, in development.
 - **Typiano**: a Windows app that plays the next note of a piano piece with every keystroke.
 - **Vocal practice tool**: analyzes pitch, timing and breathing in a song and makes practice notes.
 - **K-ON! location guide**: a checklist of 167 real places from the anime, with screenshots.
