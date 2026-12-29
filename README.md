@@ -42,10 +42,10 @@
 - **Management dashboards** — profitability on risk-weighted assets, and customer due diligence monitoring.
 - **Automated analysis reports** — recurring credit-risk reports, with every figure computed from the source data.
 
-**⚙️ Agents & infrastructure**
+**⚙️ Agents & local models**
 
-- **On-prem coding agent** — a Claude Code–style CLI that runs on local models.
-- **On-prem LLM serving** — open models on closed-network GPU servers with vLLM.
+- **Local coding agent** — a Claude Code–style CLI that runs on local models.
+- **Local LLM setup** — open models on a single-GPU workstation with vLLM, for development and testing.
 
 ---
 
@@ -93,7 +93,21 @@
 
 ### 📜 Certifications
 
-[![ADsP](https://img.shields.io/badge/ADsP-data%20analysis-2ea44f?style=flat-square)](https://www.dataq.or.kr/www/sub/a_06.do) [![SQLD](https://img.shields.io/badge/SQLD-SQL-2ea44f?style=flat-square)](https://www.dataq.or.kr/www/sub/a_04.do) [![JLPT N2](https://img.shields.io/badge/JLPT%20N2-Japanese-2ea44f?style=flat-square)](https://www.jlpt.jp/e/about/levelsummary.html)
+<table>
+  <tr>
+    <td><b>Data</b></td>
+    <td>
+      <a href="https://www.dataq.or.kr/www/sub/a_06.do"><img src="https://img.shields.io/badge/ADsP-0B5CAD?style=flat-square" alt="ADsP"/></a>
+      <a href="https://www.dataq.or.kr/www/sub/a_04.do"><img src="https://img.shields.io/badge/SQLD-0B5CAD?style=flat-square" alt="SQLD"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Japanese</b></td>
+    <td>
+      <a href="https://www.jlpt.jp/e/about/levelsummary.html"><img src="https://img.shields.io/badge/JLPT%20N2-BC002D?style=flat-square" alt="JLPT N2"/></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
