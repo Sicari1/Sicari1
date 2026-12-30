@@ -57,6 +57,8 @@
     <td><b>LLM &amp; Agents</b></td>
     <td>
       <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&amp;logo=claude&amp;logoColor=white" alt="Claude Code"/>
+      <img src="https://img.shields.io/badge/Codex-000000?style=flat-square" alt="Codex"/>
+      <img src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square" alt="Antigravity"/>
       <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&amp;logo=langchain&amp;logoColor=white" alt="LangChain"/>
       <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" alt="vLLM"/>
       <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&amp;logo=huggingface&amp;logoColor=black" alt="Hugging Face"/>
@@ -70,7 +72,6 @@
       <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn"/>
       <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas"/>
       <img src="https://img.shields.io/badge/Oracle%20SQL-F80000?style=flat-square" alt="Oracle SQL"/>
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit"/>
     </td>
   </tr>
   <tr>
